@@ -1,0 +1,2489 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Blackburn Digital | Web Design &amp; SEO Services</title><meta content="184" property="og:image:height"/><meta content="600" property="og:image:width"/><meta content="Pakistan" name="geo.placename"/><meta content="PK" name="geo.region"/>
+<meta content="index, follow, max-image-preview:large" name="robots"/>
+<meta content="Blackburn Digital builds mobile-friendly websites, SEO, paid ads, branding, social media, GBP, and WhatsApp automation for small businesses." name="description"/>
+<meta content="https://blackburn-digital.netlify.app/blackburn-digital-logo.png" name="twitter:image"/>
+<meta content="Blackburn Digital builds mobile-friendly websites, SEO, paid ads, branding, social media, GBP, and WhatsApp automation for small businesses." name="twitter:description"/>
+<meta content="Blackburn Digital | Web Design &amp; SEO Services" name="twitter:title"/>
+<link href="https://blackburn-digital.netlify.app/" rel="canonical"/>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<script>document.documentElement.classList.add('js');</script>
+<link as="image" fetchpriority="high" href="blackburn-laptop-showcase.png" rel="preload"/><link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<style>
+  :root {
+   --orange: #ff6a00;
+   --orange-2: #ff8533;
+   --orange-dark: #d95500;
+   --black: #0a0a0a;
+   --charcoal: #191919;
+   --white: #ffffff;
+   --off-white: #f8f7f4;
+   --cream: #f0ede8;
+   --muted: #6c6c6c;
+   --border: rgba(10, 10, 10, 0.1);
+   --shadow-sm: 0 10px 24px rgba(10, 10, 10, 0.08);
+   --shadow-md: 0 18px 48px rgba(10, 10, 10, 0.12);
+   --font-display: "Outfit", system-ui, sans-serif;
+   --font-body: "Inter", system-ui, sans-serif;
+   --container: 1180px;
+   --radius: 24px;
+   --header-height: 78px;
+  }
+
+  * {
+   box-sizing: border-box;
+   margin: 0;
+   padding: 0;
+  }
+
+  html {
+   scroll-behavior: smooth;
+   scroll-padding-top: calc(var(--header-height) + 16px);
+  }
+
+  body {
+   font-family: var(--font-body);
+   background: var(--off-white);
+   color: var(--charcoal);
+   overflow-x: hidden;
+   -webkit-font-smoothing: antialiased;
+   text-rendering: optimizeLegibility;
+  }
+
+  img, svg {
+   display: block;
+   max-width: 100%;
+  }
+
+  a {
+   color: inherit;
+  }
+
+  button, input, textarea, select {
+   font: inherit;
+  }
+
+  ::selection {
+   background: var(--orange);
+   color: var(--white);
+  }
+
+  .container {
+   width: min(100% - 2rem, var(--container));
+   margin-inline: auto;
+  }
+
+  .section {
+   padding: clamp(4rem, 8vw, 6.5rem) 0;
+   content-visibility: auto;
+   contain-intrinsic-size: 800px;
+  }
+
+  .section-header {
+   max-width: 680px;
+   margin: 0 auto clamp(2.5rem, 5vw, 4rem);
+   text-align: center;
+  }
+
+  .section-label {
+   display: inline-flex;
+   align-items: center;
+   gap: 0.5rem;
+   margin-bottom: 0.85rem;
+   font-family: var(--font-display);
+   font-size: 0.82rem;
+   font-weight: 800;
+   letter-spacing: 0.14em;
+   color: var(--orange);
+   text-transform: uppercase;
+  }
+
+  .section-label::before {
+   content: "";
+   width: 9px;
+   height: 9px;
+   border-radius: 99px;
+   background: var(--orange);
+   box-shadow: 0 0 0 6px rgba(255, 106, 0, 0.12);
+  }
+
+  .section-title {
+   font-family: var(--font-display);
+   font-size: clamp(2rem, 5vw, 3.55rem);
+   line-height: 1.05;
+   letter-spacing: -0.045em;
+   font-weight: 900;
+  }
+
+  .btn {
+   display: inline-flex;
+   align-items: center;
+   justify-content: center;
+   gap: 0.55rem;
+   min-height: 48px;
+   padding: 0.85rem 1.35rem;
+   border: 0;
+   border-radius: 999px;
+   cursor: pointer;
+   font-family: var(--font-display);
+   font-size: 0.94rem;
+   font-weight: 800;
+   line-height: 1;
+   text-decoration: none;
+   transition: transform 180ms ease, box-shadow 180ms ease, background 180ms ease, color 180ms ease, border-color 180ms ease;
+  }
+
+  .btn:hover {
+   transform: translateY(-2px);
+  }
+
+  .btn-primary {
+   color: var(--white);
+   background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+   box-shadow: 0 12px 28px rgba(255, 106, 0, 0.28);
+  }
+
+  .btn-primary:hover {
+   box-shadow: 0 16px 34px rgba(255, 106, 0, 0.36);
+  }
+
+  .btn-outline {
+   color: var(--black);
+   border: 1px solid rgba(10, 10, 10, 0.18);
+   background: rgba(255, 255, 255, 0.7);
+  }
+
+  .btn-outline:hover {
+   color: var(--orange-dark);
+   border-color: rgba(255, 106, 0, 0.42);
+   background: rgba(255, 106, 0, 0.08);
+  }
+
+  /* Header */
+  .header {
+   position: fixed;
+   top: 0;
+   left: 0;
+   z-index: 1000;
+   width: 100%;
+   min-height: var(--header-height);
+   display: flex;
+   align-items: center;
+   background: rgba(248, 247, 244, 0.96);
+   border-bottom: 1px solid transparent;
+   transition: min-height 220ms ease, box-shadow 220ms ease, border-color 220ms ease, background 220ms ease;
+  }
+
+  .header.is-scrolled {
+   min-height: 68px;
+   background: rgba(255, 255, 255, 0.98);
+   border-color: rgba(10, 10, 10, 0.08);
+   box-shadow: 0 10px 28px rgba(10, 10, 10, 0.08);
+  }
+
+  .header-inner {
+   width: min(100% - 2rem, 1240px);
+   margin: 0 auto;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   gap: 1rem;
+  }
+
+  .header-logo {
+   display: inline-flex;
+   align-items: center;
+   flex-shrink: 0;
+   text-decoration: none;
+  }
+
+  .site-logo {
+   width: 176px;
+   height: auto;
+   transition: width 220ms ease;
+  }
+
+  .header.is-scrolled .site-logo {
+   width: 158px;
+  }
+
+  .header-nav {
+   display: flex;
+   align-items: center;
+   gap: clamp(1rem, 2vw, 2.25rem);
+  }
+
+  .header-nav a {
+   position: relative;
+   font-family: var(--font-display);
+   font-size: 0.92rem;
+   font-weight: 700;
+   color: var(--black);
+   text-decoration: none;
+  }
+
+  .header-nav a::after {
+   content: "";
+   position: absolute;
+   left: 0;
+   bottom: -6px;
+   width: 100%;
+   height: 2px;
+   border-radius: 999px;
+   background: var(--orange);
+   transform: scaleX(0);
+   transform-origin: right;
+   transition: transform 180ms ease;
+  }
+
+  .header-nav a:hover::after,
+  .header-nav a.is-active::after {
+   transform: scaleX(1);
+   transform-origin: left;
+  }
+
+  .header-actions {
+   display: flex;
+   align-items: center;
+   gap: 0.8rem;
+  }
+
+  .phone-link {
+   display: inline-flex;
+   align-items: center;
+   gap: 0.5rem;
+   color: var(--charcoal);
+   font-size: 0.9rem;
+   font-weight: 700;
+   text-decoration: none;
+   transition: color 180ms ease;
+  }
+
+  .phone-link:hover {
+   color: var(--orange-dark);
+  }
+
+  .phone-link svg {
+   width: 19px;
+   height: 19px;
+  }
+
+  .hamburger {
+   display: none;
+   width: 44px;
+   height: 44px;
+   place-items: center;
+   border: 0;
+   border-radius: 50%;
+   background: rgba(255, 106, 0, 0.1);
+   cursor: pointer;
+  }
+
+  .hamburger-lines {
+   position: relative;
+   display: block;
+   width: 22px;
+   height: 16px;
+  }
+
+  .hamburger-lines span {
+   position: absolute;
+   left: 0;
+   width: 22px;
+   height: 2px;
+   border-radius: 99px;
+   background: var(--black);
+   transition: transform 180ms ease, opacity 180ms ease, top 180ms ease;
+  }
+
+  .hamburger-lines span:nth-child(1) { top: 0; }
+  .hamburger-lines span:nth-child(2) { top: 7px; }
+  .hamburger-lines span:nth-child(3) { top: 14px; }
+
+  .hamburger.is-open .hamburger-lines span:nth-child(1) {
+   top: 7px;
+   transform: rotate(45deg);
+  }
+
+  .hamburger.is-open .hamburger-lines span:nth-child(2) {
+   opacity: 0;
+  }
+
+  .hamburger.is-open .hamburger-lines span:nth-child(3) {
+   top: 7px;
+   transform: rotate(-45deg);
+  }
+
+  .mobile-menu {
+   position: fixed;
+   inset: 0;
+   z-index: 1200;
+   display: grid;
+   place-items: center;
+   padding: 7rem 1.25rem 2rem;
+   background: var(--black);
+   color: var(--white);
+   opacity: 0;
+   visibility: hidden;
+   pointer-events: none;
+   transform: translateY(-10px);
+   transition: opacity 220ms ease, visibility 220ms ease, transform 220ms ease;
+  }
+
+  .mobile-menu.is-open {
+   opacity: 1;
+   visibility: visible;
+   pointer-events: auto;
+   transform: translateY(0);
+  }
+
+  .mobile-menu-inner {
+   display: grid;
+   gap: 1.35rem;
+   text-align: center;
+  }
+
+  .mobile-menu-close {
+   position: fixed;
+   top: 1.1rem;
+   right: 1.1rem;
+   z-index: 1201;
+   display: grid;
+   place-items: center;
+   width: 46px;
+   height: 46px;
+   border: 1px solid rgba(255, 255, 255, 0.18);
+   border-radius: 50%;
+   color: var(--white);
+   background: rgba(255, 255, 255, 0.08);
+   font-size: 2rem;
+   line-height: 1;
+   cursor: pointer;
+  }
+
+  .mobile-menu a:not(.btn) {
+   font-family: var(--font-display);
+   font-size: clamp(2rem, 12vw, 3.4rem);
+   font-weight: 900;
+   line-height: 0.95;
+   text-decoration: none;
+   letter-spacing: -0.04em;
+  }
+
+  .mobile-cta {
+   display: grid;
+   gap: 0.8rem;
+   margin-top: 0.75rem;
+  }
+
+  .mobile-menu .btn-outline {
+   color: var(--white);
+   border-color: rgba(255, 255, 255, 0.22);
+   background: rgba(255, 255, 255, 0.08);
+  }
+
+  body.menu-open {
+   overflow: hidden;
+  }
+
+  /* Hero */
+  .hero {
+   position: relative;
+   min-height: auto;
+   display: grid;
+   align-items: center;
+   padding: calc(var(--header-height) + 2.2rem) 0 2.8rem;
+   overflow: hidden;
+   background:
+    radial-gradient(circle at 88% 18%, rgba(255, 106, 0, 0.16), transparent 28rem),
+    radial-gradient(circle at 10% 82%, rgba(255, 106, 0, 0.1), transparent 24rem),
+    linear-gradient(135deg, #fffaf3 0%, var(--off-white) 46%, #fff 100%);
+  }
+
+  .hero-bg {
+   position: absolute;
+   inset: 0;
+   pointer-events: none;
+   overflow: hidden;
+  }
+
+  .blob {
+   position: absolute;
+   border-radius: 50%;
+   background: radial-gradient(circle, rgba(255, 106, 0, 0.34), transparent 68%);
+   opacity: 0.55;
+   transform: translate3d(0, 0, 0);
+   animation: softFloat 9s ease-in-out infinite;
+  }
+
+  .blob.one {
+   width: 360px;
+   height: 360px;
+   top: 3%;
+   right: 2%;
+  }
+
+  .blob.two {
+   width: 260px;
+   height: 260px;
+   bottom: 2%;
+   left: -5%;
+   animation-duration: 11s;
+   animation-direction: reverse;
+  }
+
+  @keyframes softFloat {
+   50% { transform: translate3d(0, -18px, 0) scale(1.04); }
+  }
+
+  .hero-grid {
+   position: relative;
+   z-index: 1;
+   display: grid;
+   grid-template-columns: minmax(0, 0.94fr) minmax(390px, 1.06fr);
+   gap: clamp(1.8rem, 4vw, 3.5rem);
+   align-items: center;
+  }
+
+  .hero-copy {
+   max-width: 650px;
+  }
+
+  .hero-kicker {
+   display: inline-flex;
+   align-items: center;
+   gap: 0.55rem;
+   margin-bottom: 1.15rem;
+   padding: 0.62rem 0.9rem;
+   border: 1px solid rgba(10, 10, 10, 0.08);
+   border-radius: 999px;
+   background: rgba(255, 255, 255, 0.78);
+   box-shadow: var(--shadow-sm);
+   font-family: var(--font-display);
+   font-size: 0.78rem;
+   font-weight: 900;
+   letter-spacing: 0.08em;
+   text-transform: uppercase;
+  }
+
+  .hero-kicker i {
+   width: 10px;
+   height: 10px;
+   border-radius: 50%;
+   background: var(--orange);
+   box-shadow: 0 0 0 6px rgba(255, 106, 0, 0.12);
+  }
+
+  .hero h1 {
+   font-family: var(--font-display);
+   font-size: clamp(2.8rem, 6.2vw, 5.7rem);
+   line-height: 0.98;
+   letter-spacing: -0.06em;
+   font-weight: 900;
+   color: var(--black);
+  }
+
+  .hero h1 span {
+   color: var(--orange);
+   text-shadow: 0 12px 34px rgba(255, 106, 0, 0.18);
+  }
+
+  .hero-text {
+   max-width: 560px;
+   margin-top: 1.35rem;
+   color: #45484c;
+   font-size: clamp(1rem, 1.4vw, 1.14rem);
+   line-height: 1.72;
+  }
+
+  .hero-buttons {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 0.9rem;
+   margin-top: 1.75rem;
+  }
+
+  .hero-proof {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 0.65rem;
+   margin-top: 1.35rem;
+  }
+
+  .chip {
+   display: inline-flex;
+   align-items: center;
+   gap: 0.45rem;
+   padding: 0.56rem 0.78rem;
+   border: 1px solid rgba(10, 10, 10, 0.08);
+   border-radius: 999px;
+   background: rgba(255, 255, 255, 0.72);
+   box-shadow: 0 8px 18px rgba(10, 10, 10, 0.04);
+   color: #2f3337;
+   font-size: 0.82rem;
+   font-weight: 800;
+  }
+
+  .chip svg {
+   width: 16px;
+   height: 16px;
+   color: var(--orange);
+  }
+
+  .hero-visual {
+   position: relative;
+   min-height: 455px;
+   perspective: 1000px;
+  }
+
+  .showcase {
+   position: relative;
+   width: min(100%, 590px);
+   height: 455px;
+   margin-inline: auto;
+   transform-style: preserve-3d;
+   transition: transform 120ms linear;
+  }
+
+  .hero-mobile-panel {
+   display: none;
+  }
+
+  .hero-mobile-card {
+   max-width: 390px;
+   margin-inline: auto;
+   padding: 1.2rem;
+   border: 1px solid rgba(10, 10, 10, 0.08);
+   border-radius: 24px;
+   background: linear-gradient(145deg, rgba(255, 255, 255, 0.96), rgba(255, 248, 242, 0.98));
+   box-shadow: 0 16px 36px rgba(10, 10, 10, 0.08);
+   text-align: left;
+  }
+
+  .hero-mobile-label {
+   display: inline-block;
+   margin-bottom: 0.7rem;
+   padding: 0.42rem 0.7rem;
+   border-radius: 999px;
+   color: var(--orange-dark);
+   background: rgba(255, 106, 0, 0.1);
+   font-family: var(--font-display);
+   font-size: 0.74rem;
+   font-weight: 900;
+   letter-spacing: 0.08em;
+   text-transform: uppercase;
+  }
+
+  .hero-mobile-card h3 {
+   margin-bottom: 1rem;
+   color: var(--black);
+   font-family: var(--font-display);
+   font-size: 1.28rem;
+   line-height: 1.12;
+   letter-spacing: -0.03em;
+  }
+
+  .hero-mobile-points {
+   display: grid;
+   gap: 0.75rem;
+  }
+
+  .hero-mobile-point {
+   padding: 0.85rem 0.9rem;
+   border: 1px solid rgba(10, 10, 10, 0.06);
+   border-radius: 16px;
+   background: rgba(255, 255, 255, 0.75);
+  }
+
+  .hero-mobile-point strong {
+   display: block;
+   margin-bottom: 0.18rem;
+   color: var(--black);
+   font-family: var(--font-display);
+   font-size: 0.95rem;
+   font-weight: 800;
+  }
+
+  .hero-mobile-point span {
+   display: block;
+   color: var(--muted);
+   font-size: 0.84rem;
+   line-height: 1.5;
+  }
+
+  .hero-mobile-badges {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 0.5rem;
+   margin-top: 0.75rem;
+  }
+
+  .hero-mobile-badges span {
+   padding: 0.42rem 0.72rem;
+   border-radius: 999px;
+   color: var(--orange-dark);
+   background: rgba(255, 106, 0, 0.1);
+   font-family: var(--font-display);
+   font-size: 0.74rem;
+   font-weight: 800;
+  }
+
+  .screen-card {
+   position: absolute;
+   overflow: hidden;
+   border-radius: 28px;
+   background: #111;
+   box-shadow: var(--shadow-md);
+   transform: translate3d(0, 0, 0);
+  }
+
+  .screen-card img {
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+   object-position: top center;
+   background: #ffffff;
+  }
+
+  .screen-card.main {
+   left: 3%;
+   top: 46px;
+   width: 76%;
+   height: 285px;
+   padding: 12px;
+   transform: rotate(-1.5deg);
+  }
+
+  .screen-card.main img {
+   border-radius: 20px;
+  }
+
+  .screen-card.phone {
+   right: 2%;
+   bottom: 54px;
+   width: 128px;
+   height: 228px;
+   padding: 9px;
+   border-radius: 30px;
+   animation: cardFloat 4.5s ease-in-out infinite;
+  }
+
+  .screen-card.phone img {
+   border-radius: 21px;
+  }
+
+  .metric-card,
+  .mini-card {
+   position: absolute;
+   border: 1px solid rgba(10, 10, 10, 0.08);
+   border-radius: 22px;
+   background: rgba(255, 255, 255, 0.92);
+   box-shadow: var(--shadow-sm);
+   transform: translate3d(0, 0, 0);
+  }
+
+  .metric-card {
+   left: 0;
+   bottom: 42px;
+   width: 224px;
+   padding: 1rem;
+   animation: cardFloat 5.5s ease-in-out infinite reverse;
+  }
+
+  .metric-card strong {
+   display: block;
+   font-family: var(--font-display);
+   font-size: 1.85rem;
+   line-height: 1;
+   letter-spacing: -0.04em;
+   color: var(--black);
+  }
+
+  .metric-card span {
+   display: block;
+   margin-top: 0.35rem;
+   color: var(--muted);
+   font-size: 0.82rem;
+   font-weight: 800;
+  }
+
+  .bars {
+   display: grid;
+   grid-template-columns: repeat(7, 1fr);
+   align-items: end;
+   gap: 6px;
+   height: 56px;
+   margin-top: 0.85rem;
+  }
+
+  .bars i {
+   min-height: 12px;
+   border-radius: 999px 999px 4px 4px;
+   background: linear-gradient(180deg, var(--orange), #ffc08a);
+   transform-origin: bottom;
+   animation: barPop 1200ms ease both;
+  }
+
+  .bars i:nth-child(1) { height: 35%; animation-delay: 80ms; }
+  .bars i:nth-child(2) { height: 54%; animation-delay: 160ms; }
+  .bars i:nth-child(3) { height: 46%; animation-delay: 240ms; }
+  .bars i:nth-child(4) { height: 70%; animation-delay: 320ms; }
+  .bars i:nth-child(5) { height: 64%; animation-delay: 400ms; }
+  .bars i:nth-child(6) { height: 88%; animation-delay: 480ms; }
+  .bars i:nth-child(7) { height: 100%; animation-delay: 560ms; }
+
+  .mini-card {
+   right: 0;
+   top: 22px;
+   width: 184px;
+   padding: 1rem;
+   color: var(--white);
+   background: var(--black);
+   border-color: rgba(255, 255, 255, 0.1);
+   animation: cardFloat 4.8s ease-in-out infinite;
+  }
+
+  .mini-card small {
+   color: rgba(255, 255, 255, 0.62);
+   font-weight: 800;
+  }
+
+  .mini-card b {
+   display: block;
+   margin-top: 0.35rem;
+   font-family: var(--font-display);
+   font-size: 1.14rem;
+   line-height: 1.1;
+  }
+
+  .dots {
+   display: flex;
+   gap: 5px;
+   margin-top: 0.75rem;
+  }
+
+  .dots i {
+   width: 8px;
+   height: 8px;
+   border-radius: 50%;
+   background: var(--orange);
+  }
+
+  @keyframes cardFloat {
+   50% { transform: translate3d(0, -12px, 0); }
+  }
+
+  @keyframes barPop {
+   from { transform: scaleY(0.25); opacity: 0.3; }
+   to { transform: scaleY(1); opacity: 1; }
+  }
+
+  /* Trusted Projects */
+  .trusted-projects {
+   background: rgba(255, 255, 255, 0.72);
+   border-top: 1px solid rgba(10, 10, 10, 0.06);
+   border-bottom: 1px solid rgba(10, 10, 10, 0.06);
+   padding: 1.25rem 0;
+  }
+
+  .trusted-projects-inner {
+   display: grid;
+   grid-template-columns: 0.9fr 1.6fr;
+   gap: 1.5rem;
+   align-items: center;
+  }
+
+  .trusted-projects-text {
+   color: var(--black);
+   font-family: var(--font-display);
+   font-size: 0.95rem;
+   font-weight: 800;
+   line-height: 1.35;
+  }
+
+  .trusted-projects-list {
+   display: grid;
+   grid-template-columns: repeat(3, minmax(0, 1fr));
+   gap: 0.8rem;
+  }
+
+  .trusted-project {
+   padding: 0.9rem 1rem;
+   border: 1px solid rgba(10, 10, 10, 0.08);
+   border-radius: 18px;
+   background: rgba(255, 255, 255, 0.82);
+   box-shadow: 0 8px 18px rgba(10, 10, 10, 0.04);
+  }
+
+  .trusted-project strong {
+   display: block;
+   color: var(--black);
+   font-family: var(--font-display);
+   font-size: 0.92rem;
+   line-height: 1.15;
+  }
+
+  .trusted-project span {
+   display: block;
+   margin-top: 0.25rem;
+   color: var(--muted);
+   font-size: 0.74rem;
+   font-weight: 700;
+  }
+
+  /* Marquee */
+  .marquee {
+   overflow: hidden;
+   background: var(--orange);
+   color: var(--white);
+   padding: 1rem 0;
+  }
+
+  .marquee-track {
+   display: flex;
+   width: max-content;
+   animation: marquee 24s linear infinite;
+  }
+
+  .marquee span {
+   display: inline-flex;
+   align-items: center;
+   gap: 1.6rem;
+   padding: 0 1.6rem;
+   font-family: var(--font-display);
+   font-size: 1rem;
+   font-weight: 900;
+   letter-spacing: 0.08em;
+   text-transform: uppercase;
+   white-space: nowrap;
+  }
+
+  .marquee span::after {
+   content: "";
+   width: 8px;
+   height: 8px;
+   border-radius: 50%;
+   background: currentColor;
+   opacity: 0.62;
+  }
+
+  @keyframes marquee {
+   to { transform: translate3d(-50%, 0, 0); }
+  }
+
+  /* Cards */
+  .services {
+   background: var(--off-white);
+  }
+
+  .grid {
+   display: grid;
+   gap: 1.2rem;
+  }
+
+  .services-grid {
+   grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .service-card,
+  .portfolio-card,
+  .process-step,
+  .contact-card {
+   border: 1px solid rgba(10, 10, 10, 0.08);
+   border-radius: var(--radius);
+   background: var(--white);
+   box-shadow: 0 10px 28px rgba(10, 10, 10, 0.05);
+   transition: transform 180ms ease, box-shadow 180ms ease, border-color 180ms ease;
+  }
+
+  .service-card:hover,
+  .portfolio-card:hover,
+  .process-step:hover {
+   transform: translateY(-6px);
+   border-color: rgba(255, 106, 0, 0.22);
+   box-shadow: var(--shadow-md);
+  }
+
+  .service-card {
+   display: block;
+   padding: 1.45rem;
+   color: inherit;
+   text-decoration: none;
+  }
+
+  .service-card:focus-visible {
+   outline: 3px solid rgba(255, 106, 0, 0.45);
+   outline-offset: 4px;
+  }
+
+  .service-icon {
+   display: grid;
+   place-items: center;
+   width: 52px;
+   height: 52px;
+   margin-bottom: 1.15rem;
+   border-radius: 16px;
+   color: var(--white);
+   background: linear-gradient(135deg, var(--orange), var(--orange-dark));
+   box-shadow: 0 12px 24px rgba(255, 106, 0, 0.2);
+  }
+
+  .service-icon svg {
+   width: 26px;
+   height: 26px;
+  }
+
+  .service-card h3,
+  .portfolio-card h3,
+  .process-step h3 {
+   font-family: var(--font-display);
+   color: var(--black);
+   font-size: 1.18rem;
+   line-height: 1.1;
+   margin-bottom: 0.6rem;
+  }
+
+  .service-card p,
+  .portfolio-card p,
+  .process-step p {
+   color: var(--muted);
+   font-size: 0.94rem;
+   line-height: 1.62;
+  }
+
+  .packages .service-card ul {
+   display: grid;
+   gap: 0.5rem;
+   margin-top: 0.85rem;
+   padding-left: 1.1rem;
+   color: var(--muted);
+   font-size: 0.94rem;
+   line-height: 1.55;
+  }
+
+  /* About */
+  .about {
+   position: relative;
+   background: var(--black);
+   color: var(--white);
+   overflow: hidden;
+  }
+
+  .about::before {
+   content: "";
+   position: absolute;
+   inset: auto auto -160px -160px;
+   width: 440px;
+   height: 440px;
+   border-radius: 50%;
+   background: radial-gradient(circle, rgba(255, 106, 0, 0.18), transparent 70%);
+   pointer-events: none;
+  }
+
+  .about-grid {
+   position: relative;
+   z-index: 1;
+   display: grid;
+   grid-template-columns: minmax(0, 1fr) minmax(320px, 0.85fr);
+   gap: clamp(2rem, 5vw, 4rem);
+   align-items: center;
+  }
+
+  .about .section-title {
+   color: var(--white);
+   margin-bottom: 1.2rem;
+  }
+
+  .about-copy p {
+   color: rgba(255, 255, 255, 0.7);
+   font-size: 1.04rem;
+   line-height: 1.78;
+   margin-bottom: 1rem;
+  }
+
+  .stats {
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   gap: 1rem;
+   margin-top: 2rem;
+  }
+
+  .stat {
+   padding: 1.1rem;
+   border: 1px solid rgba(255, 255, 255, 0.1);
+   border-radius: 18px;
+   background: rgba(255, 255, 255, 0.055);
+  }
+
+  .stat strong {
+   display: block;
+   font-family: var(--font-display);
+   font-size: clamp(1.7rem, 4vw, 2.45rem);
+   color: var(--orange);
+   line-height: 1;
+  }
+
+  .stat span {
+   display: block;
+   margin-top: 0.45rem;
+   color: rgba(255, 255, 255, 0.64);
+   font-size: 0.82rem;
+   font-weight: 700;
+  }
+
+  .growth-panel {
+   padding: clamp(1.35rem, 3vw, 2rem);
+   border: 1px solid rgba(255, 255, 255, 0.1);
+   border-radius: 28px;
+   background: linear-gradient(145deg, rgba(255, 106, 0, 0.13), rgba(255, 255, 255, 0.055));
+  }
+
+  .growth-row {
+   display: grid;
+   grid-template-columns: 74px 1fr;
+   gap: 1rem;
+   align-items: center;
+   margin: 1.15rem 0;
+  }
+
+  .growth-row span {
+   color: rgba(255, 255, 255, 0.62);
+   font-size: 0.84rem;
+   font-weight: 800;
+   text-align: right;
+  }
+
+  .growth-bar {
+   height: 12px;
+   overflow: hidden;
+   border-radius: 999px;
+   background: rgba(255, 255, 255, 0.09);
+  }
+
+  .growth-bar i {
+   display: block;
+   width: var(--w);
+   height: 100%;
+   border-radius: inherit;
+   background: linear-gradient(90deg, var(--orange), #ffbe85);
+   transform: scaleX(0);
+   transform-origin: left;
+   transition: transform 1000ms ease;
+  }
+
+  .is-visible .growth-bar i {
+   transform: scaleX(1);
+  }
+
+  /* Portfolio */
+  .portfolio {
+   background: var(--white);
+  }
+
+  .portfolio-grid {
+   grid-template-columns: repeat(3, minmax(0, 1fr));
+   gap: 1.35rem;
+  }
+
+  .portfolio-card {
+   overflow: hidden;
+   background: var(--off-white);
+  }
+
+  .portfolio-media {
+   position: relative;
+   height: 270px;
+   overflow: hidden;
+   background: linear-gradient(135deg, #2a2a2a, #111);
+  }
+
+  .portfolio-media img {
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+   object-position: top center;
+   transition: transform 360ms ease;
+  }
+
+  .portfolio-card:hover .portfolio-media img {
+   transform: scale(1.045);
+  }
+
+  .portfolio-overlay {
+   position: absolute;
+   inset: 0;
+   display: flex;
+   align-items: flex-end;
+   padding: 1rem;
+   background: linear-gradient(to top, rgba(0, 0, 0, 0.72), transparent 60%);
+   opacity: 0;
+   transition: opacity 180ms ease;
+  }
+
+  .portfolio-card:hover .portfolio-overlay {
+   opacity: 1;
+  }
+
+  .portfolio-content {
+   padding: 1.25rem;
+  }
+
+  .tags {
+   display: flex;
+   flex-wrap: wrap;
+   gap: 0.45rem;
+   margin-bottom: 0.75rem;
+  }
+
+  .tag {
+   padding: 0.28rem 0.65rem;
+   border-radius: 999px;
+   color: var(--orange-dark);
+   background: rgba(255, 106, 0, 0.1);
+   font-family: var(--font-display);
+   font-size: 0.74rem;
+   font-weight: 900;
+  }
+
+  .portfolio-link {
+   display: inline-flex;
+   align-items: center;
+   gap: 0.4rem;
+   margin-top: 0.75rem;
+   color: var(--orange-dark);
+   font-family: var(--font-display);
+   font-size: 0.9rem;
+   font-weight: 900;
+   text-decoration: none;
+  }
+
+  /* Process */
+  .process {
+   position: relative;
+   overflow: hidden;
+   background:
+    radial-gradient(circle at 12% 18%, rgba(255, 106, 0, 0.13), transparent 28rem),
+    radial-gradient(circle at 88% 80%, rgba(255, 106, 0, 0.1), transparent 26rem),
+    linear-gradient(135deg, var(--cream), #fffaf3);
+  }
+
+  .process-grid {
+   grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .process-step {
+   padding: 1.25rem;
+   text-align: center;
+  }
+
+  .step-number {
+   display: grid;
+   place-items: center;
+   width: 58px;
+   height: 58px;
+   margin: 0 auto 1rem;
+   border: 2px solid rgba(255, 106, 0, 0.35);
+   border-radius: 50%;
+   color: var(--orange-dark);
+   background: rgba(255, 255, 255, 0.85);
+   font-family: var(--font-display);
+   font-size: 1.25rem;
+   font-weight: 900;
+  }
+
+  /* Contact */
+  .contact {
+   background: var(--black);
+   color: var(--white);
+  }
+
+  .contact-grid {
+   display: grid;
+   grid-template-columns: minmax(0, 0.9fr) minmax(360px, 1fr);
+   gap: clamp(2rem, 5vw, 4rem);
+   align-items: start;
+  }
+
+  .contact .section-title {
+   color: var(--white);
+   margin-bottom: 1rem;
+  }
+
+  .contact-text {
+   color: rgba(255, 255, 255, 0.66);
+   font-size: 1.04rem;
+   line-height: 1.74;
+   margin-bottom: 2rem;
+  }
+
+  .contact-methods {
+   display: grid;
+   gap: 0.85rem;
+  }
+
+  .contact-method {
+   display: grid;
+   grid-template-columns: 48px 1fr;
+   gap: 0.85rem;
+   align-items: center;
+   color: rgba(255, 255, 255, 0.76);
+   text-decoration: none;
+   transition: transform 180ms ease, color 180ms ease;
+  }
+
+  .contact-method:hover {
+   color: var(--orange);
+   transform: translateX(4px);
+  }
+
+  .contact-icon {
+   display: grid;
+   place-items: center;
+   width: 48px;
+   height: 48px;
+   border: 1px solid rgba(255, 106, 0, 0.22);
+   border-radius: 14px;
+   color: var(--orange);
+   background: rgba(255, 106, 0, 0.1);
+  }
+
+  .contact-icon svg {
+   width: 22px;
+   height: 22px;
+  }
+
+  .contact-method strong {
+   display: block;
+   color: var(--white);
+   font-family: var(--font-display);
+   font-size: 0.92rem;
+   margin-bottom: 0.12rem;
+  }
+
+  .contact-method span {
+   word-break: break-word;
+   font-size: 0.9rem;
+  }
+
+  .contact-card {
+   padding: clamp(1.25rem, 3vw, 2rem);
+   color: var(--white);
+   background: #171717;
+   border-color: rgba(255, 255, 255, 0.08);
+   box-shadow: none;
+  }
+
+  .form-row {
+   display: grid;
+   grid-template-columns: repeat(2, minmax(0, 1fr));
+   gap: 0.9rem;
+  }
+
+  .field {
+   display: grid;
+   gap: 0.45rem;
+   margin-bottom: 1rem;
+  }
+
+  .field label {
+   color: rgba(255, 255, 255, 0.72);
+   font-family: var(--font-display);
+   font-size: 0.84rem;
+   font-weight: 800;
+  }
+
+  .field input,
+  .field select,
+  .field textarea {
+   width: 100%;
+   border: 1px solid rgba(255, 255, 255, 0.12);
+   border-radius: 14px;
+   outline: 0;
+   color: var(--white);
+   background: rgba(255, 255, 255, 0.055);
+   padding: 0.95rem 1rem;
+   transition: border-color 180ms ease, background 180ms ease;
+  }
+
+  .field textarea {
+   min-height: 130px;
+   resize: vertical;
+  }
+
+  .field input:focus,
+  .field select:focus,
+  .field textarea:focus {
+   border-color: rgba(255, 106, 0, 0.75);
+   background: rgba(255, 106, 0, 0.06);
+  }
+
+  .field input::placeholder,
+  .field textarea::placeholder {
+   color: rgba(255, 255, 255, 0.32);
+  }
+
+  .field select option {
+   color: var(--white);
+   background: #171717;
+  }
+
+  .form-note {
+   margin-top: 0.85rem;
+   color: rgba(255, 255, 255, 0.5);
+   font-size: 0.82rem;
+   line-height: 1.5;
+   text-align: center;
+  }
+
+  /* Footer */
+  .footer {
+   padding: 3.5rem 0 2rem;
+   background: #151515;
+   color: var(--white);
+  }
+
+  .footer-grid {
+   display: grid;
+   grid-template-columns: 1.7fr repeat(3, 1fr);
+   gap: 2rem;
+  }
+
+  .footer-brand {
+   font-family: var(--font-display);
+   font-size: 1.55rem;
+   font-weight: 900;
+   letter-spacing: -0.03em;
+  }
+
+  .footer-brand span {
+   color: var(--orange);
+  }
+
+  .footer p,
+  .footer a {
+   color: rgba(255, 255, 255, 0.56);
+   font-size: 0.9rem;
+   line-height: 1.7;
+   text-decoration: none;
+  }
+
+  .footer p {
+   max-width: 330px;
+   margin-top: 0.8rem;
+  }
+
+  .footer h4 {
+   margin-bottom: 0.95rem;
+   font-family: var(--font-display);
+   font-size: 0.96rem;
+  }
+
+  .footer ul {
+   display: grid;
+   gap: 0.55rem;
+   list-style: none;
+  }
+
+  .footer a:hover {
+   color: var(--orange);
+  }
+
+  .footer-bottom {
+   display: flex;
+   justify-content: space-between;
+   gap: 1rem;
+   margin-top: 2.5rem;
+   padding-top: 1.4rem;
+   border-top: 1px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .footer-bottom p {
+   margin: 0;
+   max-width: none;
+   color: rgba(255, 255, 255, 0.42);
+  }
+
+  .whatsapp-float {
+   position: fixed;
+   right: 1.35rem;
+   bottom: 1.35rem;
+   z-index: 950;
+   display: grid;
+   place-items: center;
+   width: 58px;
+   height: 58px;
+   border-radius: 50%;
+   color: var(--white);
+   background: #25d366;
+   box-shadow: 0 12px 26px rgba(37, 211, 102, 0.32);
+   text-decoration: none;
+   transition: transform 180ms ease, box-shadow 180ms ease;
+  }
+
+  .whatsapp-float:hover {
+   transform: translateY(-3px) scale(1.04);
+   box-shadow: 0 16px 34px rgba(37, 211, 102, 0.42);
+  }
+
+  .whatsapp-float svg {
+   width: 29px;
+   height: 29px;
+  }
+
+  /* Scroll animations */
+  [data-animate] {
+   opacity: 1;
+   transform: none;
+  }
+
+  .js [data-animate] {
+   opacity: 0;
+   transform: translate3d(0, 28px, 0);
+   transition: opacity 650ms ease, transform 650ms ease;
+   transition-delay: var(--delay, 0ms);
+  }
+
+  .js [data-animate].is-visible {
+   opacity: 1;
+   transform: translate3d(0, 0, 0);
+  }
+
+  .toast {
+   position: fixed;
+   left: 50%;
+   bottom: 1.5rem;
+   z-index: 2000;
+   width: min(calc(100% - 2rem), 420px);
+   padding: 0.9rem 1rem;
+   border-radius: 16px;
+   color: var(--white);
+   background: var(--black);
+   box-shadow: var(--shadow-md);
+   text-align: center;
+   font-size: 0.92rem;
+   font-weight: 800;
+   transform: translate(-50%, 24px);
+   opacity: 0;
+   pointer-events: none;
+   transition: opacity 220ms ease, transform 220ms ease;
+  }
+
+  .toast.is-showing {
+   transform: translate(-50%, 0);
+   opacity: 1;
+  }
+
+  /* Responsive */
+  @media (max-width: 1100px) {
+   .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+   }
+
+   .process-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+   }
+  }
+
+  @media (max-width: 960px) {
+   .header-nav,
+   .phone-link span {
+    display: none;
+   }
+
+   .header-actions {
+    gap: .55rem;
+   }
+
+   .header-actions .btn {
+    display: inline-flex;
+    min-height: 42px;
+    padding: .75rem 1rem;
+    font-size: .84rem;
+    white-space: nowrap;
+   }
+
+   .phone-link {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    color: var(--orange-dark);
+    background: rgba(255, 106, 0, 0.1);
+   }
+
+   .hamburger {
+    display: grid;
+   }
+
+   .hero {
+    min-height: auto;
+    padding: calc(var(--header-height) + 1.4rem) 0 2.2rem;
+   }
+
+   .hero-grid,
+   .about-grid,
+   .contact-grid {
+    grid-template-columns: 1fr;
+   }
+
+   .hero-copy {
+    max-width: 760px;
+    margin-inline: auto;
+    text-align: center;
+   }
+
+   .hero-text {
+    margin-inline: auto;
+   }
+
+   .hero-buttons,
+   .hero-proof {
+    justify-content: center;
+   }
+
+   .hero-visual {
+    min-height: 430px;
+   }
+
+   .showcase {
+    height: 430px;
+   }
+
+   .about-copy {
+    text-align: center;
+   }
+
+   .portfolio-grid {
+    grid-template-columns: 1fr;
+    max-width: 560px;
+    margin-inline: auto;
+   }
+
+   .footer-grid {
+    grid-template-columns: 1fr 1fr;
+   }
+  }
+
+  @media (max-width: 680px) {
+   :root {
+    --header-height: 70px;
+   }
+
+   .container {
+    width: min(100% - 1.25rem, var(--container));
+   }
+
+   .header-inner {
+    width: min(100% - 1.25rem, 1240px);
+   }
+
+   .site-logo {
+    width: 140px;
+   }
+
+   .header.is-scrolled .site-logo {
+    width: 132px;
+   }
+
+   .header-actions .btn {
+    padding: .7rem .88rem;
+    font-size: .78rem;
+   }
+
+   .phone-link {
+    width: 40px;
+    height: 40px;
+   }
+
+   .hero h1 {
+    font-size: clamp(2.35rem, 12.5vw, 3.5rem);
+   }
+
+   .hero-buttons {
+    display: grid;
+   }
+
+   .hero-buttons .btn {
+    width: 100%;
+   }
+
+   .hero-proof {
+    display: none;
+   }
+
+   .hero-visual {
+    display: none !important;
+   }
+
+   .showcase,
+   .hero-mobile-panel {
+    display: none !important;
+   }
+
+   .blob {
+    animation: none;
+    opacity: 0.35;
+   }
+
+   .trusted-projects {
+    display: none;
+   }
+
+   .marquee {
+    padding: 0.65rem 0;
+   }
+
+   .marquee-track {
+    animation-duration: 34s;
+   }
+
+   .marquee span {
+    gap: 0.85rem;
+    padding: 0 0.85rem;
+    font-size: 0.72rem;
+    letter-spacing: 0.055em;
+   }
+
+   .services-grid,
+   .process-grid,
+   .stats,
+   .form-row,
+   .footer-grid {
+    grid-template-columns: 1fr;
+   }
+
+   .portfolio-media {
+    height: 230px;
+   }
+
+   .about-copy {
+    text-align: left;
+   }
+
+   .contact-method {
+    align-items: flex-start;
+   }
+
+   .footer-bottom {
+    flex-direction: column;
+    text-align: center;
+   }
+
+   .whatsapp-float {
+    width: 52px;
+    height: 52px;
+    right: 1rem;
+    bottom: 1rem;
+   }
+  }
+
+  @media (hover: none) {
+   .portfolio-overlay {
+    opacity: 1;
+   }
+
+   .service-card:hover,
+   .portfolio-card:hover,
+   .process-step:hover,
+   .btn:hover,
+   .whatsapp-float:hover {
+    transform: none;
+   }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+   *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
+   }
+
+   [data-animate] {
+    opacity: 1;
+    transform: none;
+   }
+  }
+ 
+  @media (max-width: 380px) {
+   .phone-link { display: none; }
+   .site-logo { width: 128px; }
+   .header.is-scrolled .site-logo { width: 122px; }
+   .header-actions .btn { padding: .68rem .8rem; }
+  }
+</style>
+<meta content="Blackburn Digital | Web Design &amp; SEO Services" property="og:title"/>
+<meta content="Blackburn Digital builds mobile-friendly websites, SEO, paid ads, branding, social media, GBP, and WhatsApp automation for small businesses." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://blackburn-digital.netlify.app/blackburn-digital-logo.png" property="og:image"/>
+<meta content="https://blackburn-digital.netlify.app/" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<!-- SEO Structured Data -->
+<meta content="Blackburn Digital" name="author"/><meta content="#ff6a00" name="theme-color"/><link href="favicon.ico" rel="icon" sizes="any"/><link href="favicon-32x32.png" rel="icon" sizes="32x32" type="image/png"/><link href="favicon-16x16.png" rel="icon" sizes="16x16" type="image/png"/><link href="apple-touch-icon-180.png" rel="apple-touch-icon" sizes="180x180"/><link href="site.webmanifest" rel="manifest"/><meta content="Blackburn Digital digital marketing agency logo" property="og:image:alt"/><meta content="Blackburn Digital" property="og:site_name"/><meta content="en_US" property="og:locale"/><meta content="Blackburn Digital digital marketing agency logo" name="twitter:image:alt"/><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": [
+        "Organization",
+        "LocalBusiness",
+        "ProfessionalService"
+      ],
+      "@id": "https://blackburn-digital.netlify.app/#business",
+      "name": "Blackburn Digital",
+      "url": "https://blackburn-digital.netlify.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://blackburn-digital.netlify.app/blackburn-digital-logo.png",
+        "width": 600,
+        "height": 184
+      },
+      "image": [
+        "https://blackburn-digital.netlify.app/blackburn-digital-logo.png",
+        "https://blackburn-digital.netlify.app/blackburn-laptop-showcase.png"
+      ],
+      "telephone": "+923703260644",
+      "email": "contact.blackburndigital@gmail.com",
+      "description": "Blackburn Digital is a digital marketing agency for small businesses, offering web design services, SEO services, paid ads management, social media marketing, branding services, Google Business Profile optimization, WhatsApp automation for business, and video editing.",
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Pakistan"
+        },
+        {
+          "@type": "Place",
+          "name": "Worldwide"
+        }
+      ],
+      "contactPoint": [
+        {
+          "@type": "ContactPoint",
+          "telephone": "+923703260644",
+          "contactType": "customer service",
+          "email": "contact.blackburndigital@gmail.com",
+          "areaServed": [
+            "PK",
+            "Worldwide"
+          ],
+          "availableLanguage": [
+            "English",
+            "Urdu"
+          ]
+        }
+      ],
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "00:00",
+          "closes": "23:59"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/blackburn.digital/"
+      ],
+      "priceRange": "$$",
+      "knowsAbout": [
+        "web design services",
+        "website design for small businesses",
+        "digital marketing agency",
+        "SEO services",
+        "paid ads management",
+        "social media marketing",
+        "Google Business Profile optimization",
+        "WhatsApp automation for business",
+        "branding services",
+        "affordable website design",
+        "business website development",
+        "lead generation website",
+        "mobile-friendly website design"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://blackburn-digital.netlify.app/#website",
+      "url": "https://blackburn-digital.netlify.app/",
+      "name": "Blackburn Digital",
+      "publisher": {
+        "@id": "https://blackburn-digital.netlify.app/#business"
+      },
+      "inLanguage": "en",
+      "description": "Blackburn Digital offers website design for small businesses, SEO services, paid ads management, social media marketing, branding services, Google Business Profile optimization, and WhatsApp automation for business."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://blackburn-digital.netlify.app/#webpage",
+      "url": "https://blackburn-digital.netlify.app/",
+      "name": "Blackburn Digital | Web Design & SEO Services",
+      "description": "Blackburn Digital builds mobile-friendly websites, SEO, paid ads, branding, social media, GBP, and WhatsApp automation for small businesses.",
+      "isPartOf": {
+        "@id": "https://blackburn-digital.netlify.app/#website"
+      },
+      "about": {
+        "@id": "https://blackburn-digital.netlify.app/#business"
+      },
+      "inLanguage": "en",
+      "keywords": "Digital Marketing Agency, web design services, website design for small businesses, digital marketing agency, SEO services, paid ads management, social media marketing"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://blackburn-digital.netlify.app/index.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://blackburn-digital.netlify.app/"
+        }
+      ]
+    },
+    {
+      "@type": "Service",
+      "@id": "https://blackburn-digital.netlify.app/#service",
+      "name": "Digital Marketing Agency",
+      "serviceType": "Digital Marketing Agency",
+      "description": "Blackburn Digital builds mobile-friendly websites, SEO, paid ads, branding, social media, GBP, and WhatsApp automation for small businesses.",
+      "provider": {
+        "@id": "https://blackburn-digital.netlify.app/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Pakistan"
+        },
+        {
+          "@type": "Place",
+          "name": "Worldwide"
+        }
+      ],
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Small business owners"
+      },
+      "offers": {
+        "@type": "Offer",
+        "availability": "https://schema.org/InStock",
+        "priceCurrency": "PKR",
+        "url": "https://blackburn-digital.netlify.app/"
+      },
+      "keywords": "Digital Marketing Agency, web design services, website design for small businesses, digital marketing agency, SEO services, paid ads management, social media marketing, Google Business Profile optimization, WhatsApp automation for business, branding services, affordable website design, business website development, lead generation website, mobile-friendly website design"
+    }
+  ]
+}</script></head>
+<body>
+<header class="header" id="header">
+<div class="header-inner">
+<a aria-label="Blackburn Digital digital marketing agency home" class="header-logo" href="#home">
+<img alt="Blackburn Digital digital marketing agency logo" class="site-logo" decoding="async" height="48" loading="eager" src="blackburn-digital-logo.png" width="176"/>
+</a>
+<nav aria-label="Primary navigation" class="header-nav"><a aria-current="page" class="is-active" href="index.html#home">Home</a><a href="digital-marketing-services-pakistan.html">Services</a><a href="index.html#work">Work</a><a href="pricing.html">Pricing</a><a href="faqs.html">FAQs</a><a href="#contact">Contact</a></nav>
+<div class="header-actions">
+<a aria-label="Call Blackburn Digital" class="phone-link" href="tel:+923703260644">
+<svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M3 5a2 2 0 0 1 2-2h3.28a1 1 0 0 1 .948.684l1.498 4.493a1 1 0 0 1-.502 1.21l-2.257 1.13a11.04 11.04 0 0 0 5.516 5.516l1.13-2.257a1 1 0 0 1 1.21-.502l4.493 1.498a1 1 0 0 1 .684.949V19a2 2 0 0 1-2 2h-1C9.716 21 3 14.284 3 6V5Z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+<span>+92 370 3260644</span>
+</a>
+<a class="btn btn-primary" href="#contact">Get a Quote</a>
+<button aria-controls="mobileMenu" aria-expanded="false" aria-label="Open menu" class="hamburger" id="hamburger" type="button">
+<span aria-hidden="true" class="hamburger-lines">
+<span></span><span></span><span></span>
+</span>
+</button>
+</div>
+</div>
+</header>
+<div aria-hidden="true" class="mobile-menu" id="mobileMenu">
+<button aria-label="Close menu" class="mobile-menu-close" id="mobileMenuClose" type="button">×</button>
+<div class="mobile-menu-inner"><a aria-current="page" class="is-active" href="index.html#home">Home</a><a href="digital-marketing-services-pakistan.html">Services</a><a href="index.html#work">Work</a><a href="pricing.html">Pricing</a><a href="faqs.html">FAQs</a><a href="#contact">Contact</a><div class="mobile-cta"><a class="btn btn-outline" href="tel:+923703260644">Call Now</a><a class="btn btn-primary" href="#contact">Get a Quote</a></div></div>
+</div>
+<main>
+<section class="hero" id="home">
+<div aria-hidden="true" class="hero-bg">
+<div class="blob one"></div>
+<div class="blob two"></div>
+</div>
+<div class="container hero-grid">
+<div class="hero-copy">
+<div class="hero-kicker" data-animate=""><i></i> Digital growth partner</div>
+<h1 data-animate="" style="--delay:80ms">Mobile-Friendly Web Design That Grows <span>Your Business.</span></h1>
+<p class="hero-text" data-animate="" style="--delay:160ms">Blackburn Digital creates affordable websites and practical digital marketing support for small businesses that need better online trust, clearer services, and more calls, WhatsApp messages, or quote requests.</p>
+<div class="hero-buttons" data-animate="" style="--delay:240ms">
+<a class="btn btn-primary" href="#contact">Book Free Consultation
+       <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" viewbox="0 0 24 24" width="18"><path d="M17 8l4 4m0 0l-4 4m4-4H3" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</a>
+<a class="btn btn-outline" href="#work">See Our Work</a>
+</div>
+<div class="hero-proof" data-animate="" style="--delay:320ms">
+<span class="chip"><svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M5 13l4 4L19 7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg> Selected Website Concepts</span>
+<span class="chip"><svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M12 18h.01M8 21h8a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2Z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg> Mobile-first builds</span>
+<span class="chip"><svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7Z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg> Fast response</span>
+</div>
+</div>
+<div class="hero-visual" data-animate="" style="--delay:200ms">
+<div class="showcase" id="showcase">
+<div class="screen-card main">
+<img alt="Blackburn Digital lead generation website design shown on laptop" decoding="async" fetchpriority="high" height="825" loading="eager" src="blackburn-laptop-showcase.png" width="1100"/>
+</div>
+<div class="screen-card phone">
+<img alt="Blackburn Digital mobile-friendly website design shown on phone" decoding="async" height="1155" loading="lazy" src="blackburn-mobile-showcase.png" width="650"/>
+</div>
+<div class="metric-card">
+<strong>Examples</strong>
+<span>Growing business website examples</span>
+<div aria-hidden="true" class="bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+</div>
+<div class="mini-card">
+<small>Blackburn system</small>
+<b>Design → Trust → Leads</b>
+<div aria-hidden="true" class="dots"><i></i><i></i><i></i><i></i></div>
+</div>
+</div>
+<div class="hero-mobile-panel">
+<div class="hero-mobile-card">
+<img alt="Blackburn Digital mobile-friendly website design shown on phone" decoding="async" height="1155" loading="lazy" src="blackburn-mobile-showcase.png" width="650"/>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section aria-label="Trusted projects" class="trusted-projects">
+<div class="container trusted-projects-inner">
+<p class="trusted-projects-text">Mobile-friendly website design, SEO basics, ads, and content support for small business growth</p>
+<div class="trusted-projects-list">
+<div class="trusted-project">
+<strong>Dr. Attiya’s Dental Empire</strong>
+<span>Dental Website</span>
+</div>
+<div class="trusted-project">
+<strong>The Destination Farmhouse</strong>
+<span>Venue Website</span>
+</div>
+<div class="trusted-project">
+<strong>Khan &amp; Sons Electric</strong>
+<span>Electric / Solar Website</span>
+</div>
+</div>
+</div>
+</section>
+<section aria-label="Services marquee" class="marquee">
+<div aria-hidden="true" class="marquee-track">
+<span>Web Design</span><span>SEO</span><span>Paid Ads</span><span>Social Media</span><span>Branding</span><span>Automation</span><span>Google Business Profile</span>
+<span>Web Design</span><span>SEO</span><span>Paid Ads</span><span>Social Media</span><span>Branding</span><span>Automation</span><span>Google Business Profile</span>
+</div>
+</section>
+<section class="section services" id="services">
+<div class="container">
+<div class="section-header" data-animate="">
+<span class="section-label">What We Do</span>
+<h2 class="section-title">Digital Marketing Services for Small Businesses</h2>
+</div>
+<div class="grid services-grid">
+<a aria-label="View Web Design service" class="service-card" data-animate="" href="webdesign.html">
+<div class="service-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M9.75 17 9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2Z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg></div>
+<h3>Web Design Services</h3>
+<p>Affordable website design and mobile-friendly website design that explain your offer, build trust, and guide visitors toward WhatsApp, calls, forms, or booking actions.</p>
+</a>
+<a aria-label="View Basic SEO service" class="service-card" data-animate="" href="seo.html">
+<div class="service-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="m21 21-6-6m2-5a7 7 0 1 1-14 0 7 7 0 0 1 14 0Z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg></div>
+<h3>SEO Services</h3>
+<p>Practical SEO services with cleaner page titles, headings, internal links, technical checks, and content structure that help customers and search engines understand each page.</p>
+</a>
+<a aria-label="View Paid Ads service" class="service-card" data-animate="" href="paidads.html">
+<div class="service-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M11 3.055A9 9 0 1 0 20.945 13H11V3.055Z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path><path d="M20.488 9H15V3.512A9.025 9.025 0 0 1 20.488 9Z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg></div>
+<h3>Paid Ads Management</h3>
+<p>Paid ads management for Google and Meta campaigns with clearer targeting, better offers, stronger creative direction, and more qualified customer inquiries.</p>
+</a>
+<a aria-label="View Social Media service" class="service-card" data-animate="" href="socialmedia.html">
+<div class="service-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M17 8h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2v4l-4-4H9a2 2 0 0 1-2-2v-1m10-7V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h2v4l4-4h4a2 2 0 0 0 2-2V8Z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg></div>
+<h3>Social Media Marketing</h3>
+<p>Social media marketing with content planning, profile clarity, campaign direction, and post ideas that keep your business active, consistent, and easier to trust online.</p>
+</a>
+<a aria-label="View Branding service" class="service-card" data-animate="" href="branding.html">
+<div class="service-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M7 21a4 4 0 0 1-4-4V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v12a4 4 0 0 1-4 4Zm0 0h12a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 0 1 2.828 0l2.829 2.829a2 2 0 0 1 0 2.828l-8.486 8.485" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg></div>
+<h3>Branding Services</h3>
+<p>Branding services for logo direction, color, typography, and visual identity so your website, ads, and social profiles look professional and consistent.</p>
+</a>
+<a aria-label="View WhatsApp Setup and Automation service" class="service-card" data-animate="" href="automation.html">
+<div class="service-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M13 10V3L4 14h7v7l9-11h-7Z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg></div>
+<h3>WhatsApp Automation for Business</h3>
+<p>WhatsApp automation for business with WhatsApp buttons, inquiry flows, quick replies, lead routing, and simple automations that make messages easier to manage.</p>
+</a>
+<a aria-label="View Google Business Profile service" class="service-card" data-animate="" href="gbp.html">
+<div class="service-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M17.657 16.657 13.414 20.9a2 2 0 0 1-2.827 0l-4.244-4.243a8 8 0 1 1 11.314 0Z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path><path d="M15 11a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg></div>
+<h3>Google Business Profile Optimization</h3>
+<p>Google Business Profile optimization with profile cleanup, service clarity, category guidance, photo ideas, local SEO support, and review strategy for more local inquiries.</p>
+</a>
+<a aria-label="View Video Editing service" class="service-card" data-animate="" href="videoediting.html">
+<div class="service-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="m15 10 4.553-2.276A1 1 0 0 1 21 8.618v6.764a1 1 0 0 1-1.447.894L15 14M4 6h9a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2Z" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8"></path></svg></div>
+<h3>Video Editing</h3>
+<p>Clean reels, shorts, ad videos, captions, hooks, and social-ready exports that support social media marketing and turn raw footage into useful business content.</p>
+</a>
+</div>
+</div>
+</section>
+<section class="section about" id="about">
+<div class="container about-grid">
+<div class="about-copy" data-animate="">
+<span class="section-label">Who We Are</span>
+<h2 class="section-title">Turning Website Traffic Into Leads and Customers</h2>
+<p>Blackburn Digital helps growing businesses build clean, mobile-friendly websites and simple digital systems that make it easier for customers to contact, trust, and book them.</p>
+<p>We focus on clear website structure, fast response, honest guidance, and practical pricing for businesses that need a stronger online presence without confusing agency pressure.</p>
+<div class="stats">
+<div class="stat"><strong>Mobile-first</strong><span>Websites built for phone users</span></div>
+<div class="stat"><strong>Fast response</strong><span>Quick replies and clear next steps</span></div>
+<div class="stat"><strong>Clear pricing</strong><span>No confusing agency packages</span></div>
+</div>
+</div>
+<div class="growth-panel" data-animate="">
+<div class="growth-row"><span>Website</span><div class="growth-bar"><i style="--w:76%"></i></div></div>
+<div class="growth-row"><span>WhatsApp</span><div class="growth-bar"><i style="--w:92%"></i></div></div>
+<div class="growth-row"><span>Maps</span><div class="growth-bar"><i style="--w:63%"></i></div></div>
+<div class="growth-row"><span>Basic SEO</span><div class="growth-bar"><i style="--w:86%"></i></div></div>
+</div>
+</div>
+</section>
+<section class="section portfolio" id="work">
+<div class="container">
+<div class="section-header" data-animate="">
+<span class="section-label">Website Concepts</span>
+<h2 class="section-title">Lead Generation Website Concepts Built for Small Businesses</h2>
+</div>
+<div class="grid portfolio-grid">
+<article class="portfolio-card" data-animate="">
+<div class="portfolio-media">
+<img alt="Dental clinic website design for small business by Blackburn Digital" decoding="async" height="404" loading="lazy" src="attiyasdental.png" width="850"/>
+<div class="portfolio-overlay"><a class="btn btn-primary" href="https://attiyasdental.netlify.app/" rel="noopener noreferrer" target="_blank">View Demo</a></div>
+</div>
+<div class="portfolio-content">
+<div class="tags"><span class="tag">Demo Concept</span><span class="tag">Dental Website</span></div>
+<h3>Dr. Attiya’s Dental Empire</h3>
+<p>A sample dental website concept focused on trust, clear services, and easy appointment action.</p>
+<a class="portfolio-link" href="https://attiyasdental.netlify.app/" rel="noopener noreferrer" target="_blank">View Demo Concept →</a>
+</div>
+</article>
+<article class="portfolio-card" data-animate="">
+<div class="portfolio-media">
+<img alt="Farmhouse and venue website design concept by Blackburn Digital" decoding="async" height="400" loading="lazy" src="thedestination.png" width="850"/>
+<div class="portfolio-overlay"><a class="btn btn-primary" href="https://thedestination-farmhousee.netlify.app/" rel="noopener noreferrer" target="_blank">View Demo</a></div>
+</div>
+<div class="portfolio-content">
+<div class="tags"><span class="tag">Demo Concept</span><span class="tag">Venue Website</span></div>
+<h3>The Destination Farmhouse</h3>
+<p>A sample venue website concept with strong imagery, clear facilities, and a simple inquiry journey.</p>
+<a class="portfolio-link" href="https://thedestination-farmhousee.netlify.app/" rel="noopener noreferrer" target="_blank">View Demo Concept →</a>
+</div>
+</article>
+<article class="portfolio-card" data-animate="">
+<div class="portfolio-media">
+<img alt="Electric and solar business website design concept by Blackburn Digital" decoding="async" height="405" loading="lazy" src="khanandsons.png" width="850"/>
+<div class="portfolio-overlay"><a class="btn btn-primary" href="https://khansonselectric.netlify.app/" rel="noopener noreferrer" target="_blank">View Demo</a></div>
+</div>
+<div class="portfolio-content">
+<div class="tags"><span class="tag">Demo Concept</span><span class="tag">Electric / Solar</span></div>
+<h3>Khan &amp; Sons Electric</h3>
+<p>A sample electric and solar website concept shaped around services, credibility, and direct inquiry.</p>
+<a class="portfolio-link" href="https://khansonselectric.netlify.app/" rel="noopener noreferrer" target="_blank">View Demo Concept →</a>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section class="section process" id="process">
+<div class="container">
+<div class="section-header" data-animate="">
+<span class="section-label">How We Work</span>
+<h2 class="section-title">From Website Strategy to Lead Generation</h2>
+</div>
+<div class="grid process-grid">
+<article class="process-step" data-animate=""><div class="step-number">1</div><h3>Discover</h3><p>We learn your business, audience, and goals inside out.</p></article>
+<article class="process-step" data-animate=""><div class="step-number">2</div><h3>Strategy</h3><p>A custom roadmap built for your market and budget.</p></article>
+<article class="process-step" data-animate=""><div class="step-number">3</div><h3>Design</h3><p>Clean pages and digital assets built around your real offer.</p></article>
+<article class="process-step" data-animate=""><div class="step-number">4</div><h3>Launch</h3><p>The website goes live after link, form, mobile, and contact-path checks.</p></article>
+<article class="process-step" data-animate=""><div class="step-number">5</div><h3>Optimize</h3><p>We review what can be improved next using real visitor, inquiry, and campaign signals.</p></article>
+</div>
+</div>
+</section>
+<section class="section packages" id="packages">
+<div class="container">
+<div class="section-header" data-animate="">
+<span class="section-label">Packages</span>
+<h2 class="section-title">Affordable Website Design Packages for Growing Businesses</h2>
+<p class="section-text">Clear starting points for businesses that need a clean online presence without confusing agency pricing.</p>
+</div>
+<div class="grid portfolio-grid">
+<article class="service-card" data-animate="">
+<h3>Starter Website</h3>
+<ul>
+<li>One-page website</li>
+<li>Mobile-friendly design</li>
+<li>WhatsApp button</li>
+<li>Google Maps</li>
+<li>Basic service sections</li>
+</ul>
+</article>
+<article class="service-card" data-animate="">
+<h3>Business Website</h3>
+<ul>
+<li>Multi-section website</li>
+<li>Services/pages</li>
+<li>Contact form</li>
+<li>Basic SEO</li>
+<li>Domain/hosting guidance</li>
+</ul>
+</article>
+<article class="service-card" data-animate="">
+<h3>Growth Package</h3>
+<ul>
+<li>Website</li>
+<li>Google Business Profile optimization</li>
+<li>Basic SEO</li>
+<li>Social media/ads support</li>
+</ul>
+</article>
+</div>
+</div>
+</section>
+<section class="section contact" id="contact">
+<div class="container contact-grid">
+<div data-animate="">
+<span class="section-label">Start a Project</span>
+<h2 class="section-title">Ready to Burn Brighter?</h2>
+<p class="contact-text">Tell us what you need. Message us anytime — we are open for project inquiries 24/7 and will reply with the next step as soon as possible.</p>
+<div class="contact-methods">
+<a class="contact-method" href="mailto:contact.blackburndigital@gmail.com">
+<div class="contact-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M3 8l7.89 5.26a2 2 0 0 0 2.22 0L21 8M5 19h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2Z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></div>
+<div><strong>Email</strong><span>contact.blackburndigital@gmail.com</span></div>
+</a>
+<a class="contact-method" href="tel:+923703260644">
+<div class="contact-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M3 5a2 2 0 0 1 2-2h3.28a1 1 0 0 1 .948.684l1.498 4.493a1 1 0 0 1-.502 1.21l-2.257 1.13a11.04 11.04 0 0 0 5.516 5.516l1.13-2.257a1 1 0 0 1 1.21-.502l4.493 1.498a1 1 0 0 1 .684.949V19a2 2 0 0 1-2 2h-1C9.716 21 3 14.284 3 6V5Z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></div>
+<div><strong>Phone / WhatsApp</strong><span>+92 370 3260644</span></div>
+</a>
+<a class="contact-method" href="https://www.instagram.com/blackburn_digital/" rel="noopener noreferrer" target="_blank">
+<div class="contact-icon"><svg aria-hidden="true" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37Zm1.5-4.87h.01M7.5 3h9A4.5 4.5 0 0 1 21 7.5v9a4.5 4.5 0 0 1-4.5 4.5h-9A4.5 4.5 0 0 1 3 16.5v-9A4.5 4.5 0 0 1 7.5 3Z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg></div>
+<div><strong>Instagram</strong><span>@blackburn_digital</span></div>
+</a>
+</div>
+</div>
+<div class="contact-card" data-animate="">
+<form action="https://api.web3forms.com/submit" id="contactForm" method="POST">
+<input name="access_key" type="hidden" value="525c93c3-ab8a-4793-b9a0-e3e92ee9ebf0"/>
+<input name="subject" type="hidden" value="New Project Inquiry - Blackburn Digital"/>
+<input name="from_name" type="hidden" value="Blackburn Digital Website"/>
+<div class="form-row">
+<div class="field">
+<label for="name">Name</label>
+<input id="name" name="name" placeholder="Your name" required="" type="text"/>
+</div>
+<div class="field">
+<label for="email">Email</label>
+<input id="email" name="email" placeholder="you@business.com" required="" type="email"/>
+</div>
+</div>
+<div class="field">
+<label for="service">Service Interested In</label>
+<select id="service" name="service" required="">
+<option disabled="" selected="" value="">Select a service</option>
+<option value="Web Design">Web Design</option>
+<option value="SEO">SEO</option>
+<option value="Paid Ads">Paid Ads</option>
+<option value="Social Media Marketing">Social Media Marketing</option>
+<option value="Branding">Branding</option>
+<option value="Automation">Automation</option>
+<option value="Google Business Profile">Google Business Profile</option>
+<option value="Video Editing">Video Editing</option>
+<option value="Multiple Services">Multiple Services</option>
+</select>
+</div>
+<div class="field">
+<label for="budget">Budget Range (PKR)</label>
+<select id="budget" name="budget">
+<option disabled="" selected="" value="">Select budget</option>
+<option value="PKR 10,000 - 20,000">PKR 10,000 - 20,000</option>
+<option value="PKR 20,000 - 40,000">PKR 20,000 - 40,000</option>
+<option value="PKR 40,000 - 70,000">PKR 40,000 - 70,000</option>
+<option value="PKR 70,000+">PKR 70,000+</option>
+</select>
+</div>
+<div class="field">
+<label for="message">Project Details</label>
+<textarea id="message" name="message" placeholder="Tell us about your project, goals, and timeline..."></textarea>
+</div>
+<button class="btn btn-primary" style="width:100%;" type="submit">Send Message
+       <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" viewbox="0 0 24 24" width="18"><path d="m12 19 9 2-9-18-9 18 9-2Zm0 0v-8" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</button>
+<p class="form-note">Your message will be sent directly to Blackburn Digital.</p>
+</form>
+</div>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="container">
+<div class="footer-grid">
+<div>
+<div class="footer-brand">Blackburn Digital</div>
+<p>Blackburn Digital helps growing businesses build clean websites, stronger marketing systems, and simple digital paths that make it easier for customers to contact, trust, and choose them.</p>
+</div>
+<div>
+<h4>Services</h4>
+<ul>
+<li><a href="digital-marketing-services-pakistan.html">Digital Marketing</a></li>
+<li><a href="webdesign.html">Web Design</a></li>
+<li><a href="paidads.html">Paid Ads</a></li>
+<li><a href="socialmedia.html">Social Media</a></li>
+<li><a href="seo.html">SEO</a></li>
+</ul>
+</div>
+<div>
+<h4>Company</h4>
+<ul>
+<li><a href="about.html">About</a></li>
+<li><a href="index.html#work">View Work</a></li>
+<li><a href="industries.html">Industries</a></li>
+<li><a href="pricing.html">Pricing</a></li>
+<li><a href="faqs.html">FAQs</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+</ul>
+</div>
+<div>
+<h4>Connect</h4>
+<ul>
+<li><a href="https://www.instagram.com/blackburn.digital/" rel="noopener noreferrer" target="_blank">Instagram</a></li>
+<li><a href="https://wa.me/923703260644" rel="noopener noreferrer" target="_blank">WhatsApp</a></li>
+<li><a href="mailto:contact.blackburndigital@gmail.com">Email</a></li>
+<li>Open for inquiries 24/7</li>
+<li>Local &amp; international projects</li>
+</ul>
+</div>
+</div>
+<div class="footer-bottom">
+<p>© 2026 Blackburn Digital. All rights reserved.</p>
+<p style="color:var(--orange);font-weight:800;">Built to Burn Brighter.</p>
+</div>
+</div>
+</footer>
+<a aria-label="Chat on WhatsApp" class="whatsapp-float" href="https://wa.me/923703260644" rel="noopener noreferrer" target="_blank">
+<svg aria-hidden="true" fill="currentColor" viewbox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26C2.168 6.442 6.603 2.008 12.055 2.008c2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884M20.464 3.488A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"></path></svg>
+</a>
+<div aria-live="polite" class="toast" id="toast" role="status"></div>
+<script>
+  (() => {
+   "use strict";
+
+   const $ = (selector, root = document) => root.querySelector(selector);
+   const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+   const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+   const isFinePointer = window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
+   const header = $("#header");
+   const hamburger = $("#hamburger");
+   const mobileMenu = $("#mobileMenu");
+   const mobileMenuClose = $("#mobileMenuClose");
+   const navLinks = $$("a[href^='#']");
+   const sectionLinks = $$(".header-nav a[href^='#']");
+   const sections = sectionLinks
+    .map(link => document.querySelector(link.getAttribute("href")))
+    .filter(Boolean);
+
+   const setHeaderState = () => {
+    if (!header) return;
+    header.classList.toggle("is-scrolled", window.scrollY > 20);
+   };
+
+   let scrollTicking = false;
+   window.addEventListener("scroll", () => {
+    if (scrollTicking) return;
+    scrollTicking = true;
+    requestAnimationFrame(() => {
+     setHeaderState();
+     scrollTicking = false;
+    });
+   }, { passive: true });
+   setHeaderState();
+
+   const setMenu = (open) => {
+    if (!hamburger || !mobileMenu) return;
+    hamburger.classList.toggle("is-open", open);
+    hamburger.setAttribute("aria-expanded", String(open));
+    mobileMenu.classList.toggle("is-open", open);
+    mobileMenu.setAttribute("aria-hidden", String(!open));
+    document.body.classList.toggle("menu-open", open);
+   };
+
+   hamburger?.addEventListener("click", () => {
+    setMenu(!mobileMenu.classList.contains("is-open"));
+   });
+
+   mobileMenuClose?.addEventListener("click", () => {
+    setMenu(false);
+   });
+
+   mobileMenu?.addEventListener("click", (event) => {
+    const clickedLink = event.target.closest("a");
+    if (clickedLink) setMenu(false);
+   });
+
+   window.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") setMenu(false);
+   });
+
+   navLinks.forEach((link) => {
+    link.addEventListener("click", (event) => {
+     const href = link.getAttribute("href");
+     if (!href || href === "#") return;
+     const target = document.querySelector(href);
+     if (!target) return;
+     event.preventDefault();
+     target.scrollIntoView({ behavior: prefersReduced ? "auto" : "smooth", block: "start" });
+    });
+   });
+
+   const revealItems = $$("[data-animate]");
+   if (prefersReduced || !("IntersectionObserver" in window)) {
+    revealItems.forEach(el => el.classList.add("is-visible"));
+   } else {
+    const revealObserver = new IntersectionObserver((entries, observer) => {
+     entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add("is-visible");
+      observer.unobserve(entry.target);
+     });
+    }, { threshold: 0.14, rootMargin: "0px 0px -40px 0px" });
+
+    revealItems.forEach((el) => revealObserver.observe(el));
+   }
+
+   if ("IntersectionObserver" in window && sections.length) {
+    const activeObserver = new IntersectionObserver((entries) => {
+     entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      const id = entry.target.id;
+      sectionLinks.forEach((link) => {
+       link.classList.toggle("is-active", link.getAttribute("href") === `#${id}`);
+      });
+     });
+    }, { threshold: 0.45 });
+
+    sections.forEach((section) => activeObserver.observe(section));
+   }
+
+   const counters = $$(".counter");
+   const animateCounter = (counter) => {
+    if (counter.dataset.done === "true") return;
+    counter.dataset.done = "true";
+
+    const target = Number(counter.dataset.target || 0);
+    const duration = 1200;
+    const start = performance.now();
+
+    const tick = (now) => {
+     const progress = Math.min((now - start) / duration, 1);
+     const eased = 1 - Math.pow(1 - progress, 3);
+     counter.textContent = String(Math.round(target * eased));
+     if (progress < 1) requestAnimationFrame(tick);
+    };
+
+    requestAnimationFrame(tick);
+   };
+
+   if (prefersReduced || !("IntersectionObserver" in window)) {
+    counters.forEach((counter) => {
+     counter.textContent = counter.dataset.target || "0";
+    });
+   } else {
+    const counterObserver = new IntersectionObserver((entries, observer) => {
+     entries.forEach((entry) => {
+      if (!entry.isIntersecting) return;
+      animateCounter(entry.target);
+      observer.unobserve(entry.target);
+     });
+    }, { threshold: 0.35 });
+
+    counters.forEach((counter) => counterObserver.observe(counter));
+   }
+
+   const showcase = $("#showcase");
+   const heroVisual = showcase?.closest(".hero-visual");
+   let rafId = 0;
+
+   if (showcase && heroVisual && isFinePointer && !prefersReduced) {
+    heroVisual.addEventListener("pointermove", (event) => {
+     const rect = heroVisual.getBoundingClientRect();
+     const x = (event.clientX - rect.left) / rect.width - 0.5;
+     const y = (event.clientY - rect.top) / rect.height - 0.5;
+     const rotateX = y * -7;
+     const rotateY = x * 9;
+
+     cancelAnimationFrame(rafId);
+     rafId = requestAnimationFrame(() => {
+      showcase.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+     });
+    }, { passive: true });
+
+    heroVisual.addEventListener("pointerleave", () => {
+     cancelAnimationFrame(rafId);
+     showcase.style.transform = "rotateX(0deg) rotateY(0deg)";
+    });
+   }
+
+   const toast = $("#toast");
+   const showToast = (message) => {
+    if (!toast) return;
+    toast.textContent = message;
+    toast.classList.add("is-showing");
+    window.clearTimeout(showToast.timer);
+    showToast.timer = window.setTimeout(() => toast.classList.remove("is-showing"), 2600);
+   };
+
+   const form = $("#contactForm");
+   form?.addEventListener("submit", async (event) => {
+    event.preventDefault();
+
+    const button = form.querySelector('button[type="submit"]');
+    const originalText = button?.textContent || "Send Message";
+
+    if (button) {
+     button.disabled = true;
+     button.textContent = "Sending...";
+    }
+
+    try {
+     const response = await fetch(form.action, {
+      method: "POST",
+      body: new FormData(form)
+     });
+
+     const result = await response.json();
+
+     if (result.success) {
+      showToast("Message sent successfully. We will contact you soon.");
+      form.reset();
+     } else {
+      showToast("Something went wrong. Please try again.");
+     }
+    } catch (error) {
+     showToast("Network error. Please try again.");
+    } finally {
+     if (button) {
+      button.disabled = false;
+      button.textContent = originalText;
+     }
+    }
+   });
+  })();
+ </script>
+</body>
+</html>

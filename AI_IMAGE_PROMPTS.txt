@@ -1,0 +1,25 @@
+Blackburn Digital website image prompt pack
+
+Use this prompt to generate clean images for the Industries page if you want to replace the included local branded images.
+
+Main prompt:
+Create a set of six premium, realistic-but-clean digital marketing website images for Blackburn Digital. Style: modern agency website visuals, bright white background, black and orange brand accents (#ff6a00 and #111111), clean business photography mixed with subtle UI mockups, professional lighting, no messy backgrounds, no random text, no watermark, no logos from other brands.
+
+Create one image for each business type:
+1. Small businesses: clean storefront or desk scene with website dashboard mockup and growth elements.
+2. Restaurants and cafes: modern cafe table or menu scene with social media content planning and booking UI mockup.
+3. Clinics and doctors: clean clinic reception or dental/medical workspace with appointment website UI mockup.
+4. Local shops and service providers: local service counter or shop scene with Google profile/map pin style UI mockup.
+5. Startups and new brands: laptop, brand board, landing page wireframe, and launch campaign visuals.
+6. Personal brands: creator desk with camera/phone, short-video timeline UI, and portfolio website mockup.
+
+Output requirements:
+- 16:9 ratio
+- 1200x700 or higher
+- Consistent lighting and brand colors
+- No readable text inside the image
+- No people faces close-up
+- Clean, premium, trustworthy, not childish
+
+Negative prompt:
+blurry, cluttered, cheap 3D, cartoon, random colors, stock photo watermark, text mistakes, fake logos, low resolution, messy office, over-saturated, unrealistic hands, distorted screens

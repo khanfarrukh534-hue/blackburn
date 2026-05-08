@@ -1,0 +1,19 @@
+{
+  "name": "Blackburn Digital",
+  "short_name": "Blackburn Digital",
+  "icons": [
+    {
+      "src": "blackburn-favicon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "apple-touch-icon-180.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ],
+  "theme_color": "#ff6a00",
+  "background_color": "#ffffff",
+  "display": "standalone"
+}

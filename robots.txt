@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /*.md$
+Disallow: /README.txt
+Disallow: /AI_IMAGE_PROMPTS.txt
+Disallow: /SEO-FINAL-32-SERVICE-PAGES-REPORT.md
+Disallow: /SEO-OPTIMIZATION-CHANGELOG.md
+
+Sitemap: https://blackburn-digital.netlify.app/sitemap.xml
